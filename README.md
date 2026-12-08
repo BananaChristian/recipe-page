@@ -26,8 +26,8 @@ Build out this recipe page and get it looking as close to the design as possible
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Recipe page](https://bananachristian.github.io/recipe-page/)
+- Live Site URL: [Recipe page](https://BananaChristian.github.io/recipe-page/)
 
 ## My process
 
